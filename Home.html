@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Styles.css">
+    <style>
+        .glide-right {
+            position: absolute;
+            height: 250px;
+           
+            /* Adjust the width as needed */
+            animation: glide 5s linear infinite;
+        }
+
+        @keyframes glide {
+            0% {
+                left: -100px;
+                /* Start position (off-screen to the left) */
+            }
+
+            100% {
+                left: 100%;
+                /* End position (off-screen to the right) */
+            }
+
+        }
+
+        .image-container {
+            position: relative;
+            width: 40%;
+            overflow-x: hidden;
+        }
+
+        body {
+            background-image: url(Images/matrix-code.gif);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="Content">
+        <header>
+            <h1>Hi I am Thomas A Anderson</h1>
+
+        </header>
+
+        <nav>
+
+            <mark><a href="Home.html">Home</a> </mark>
+            <a href="About.html" target="_blank">About</a>
+            <a href="Skills.html" target="_blank">Skills</a>
+
+            <a href="Project.html" target="_blank">Projects</a>
+            <a href="https://www.instagram.com/thematrixmovie?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                target="_blank">Blog</a>
+            <a href="Contact.html" target="_blank">Contact</a>
+
+        </nav>
+
+
+        <main>
+
+            <p>
+                Thomas Anderson is a dedicated software programmer with a strong background in developing secure and
+                efficient software solutions.
+                By day, he excels in his role at Metacortex, a leading software company, where he is known for his
+                meticulous attention to detail and problem-solving skills.
+            </p>
+            <img src="Images/Screenshot 2024-08-20 182316.png" alt="image not found" 
+              class="glide-right image-container" >
+
+
+
+        </main>
+
+        <footer>
+
+            <p>&copy; 2024| Thomas A. Anderson</p>
+            <p>All Photos by <a
+                    href="https://www.google.com/search?q=bill+pope&rlz=1C1ONGR_enZA1096ZA1096&oq=Bill+Pope&gs_lcrp=EgZjaHJvbWUqCggAEAAY4wIYgAQyCggAEAAY4wIYgAQyBwgBEC4YgAQyBwgCEAAYgAQyBwgDEAAYgAQyBwgEEAAYgAQyBwgFEAAYgAQyBwgGEAAYgAQyBwgHEAAYgAQyBwgIEAAYgAQyBwgJEAAYgATSAQgzNzAwajBqOagCBrACAQ&sourceid=chrome&ie=UTF-8"
+                    target="_blank">Bill Pope</a> </p>
+            <p>Powerd By <span style="color:rgb(1%, 61%, 38%);">The Matrix</span></p>
+
+        </footer>
+    </div>
+
+</body>
+
+</html>

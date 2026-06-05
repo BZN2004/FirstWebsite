@@ -1,0 +1,36 @@
+table {
+    width: 100%;
+    border-collapse: collapse;
+    
+    
+}
+th, td {
+    
+    padding: 2px;
+   font-size:small;
+    text-align: left;
+}
+td {
+    border-style: solid;
+    border-radius: 20px;
+border-color: red;
+
+}
+form{
+    border: 1px;
+    border-style:groove;
+    margin: 2px;
+    border-color: white;
+}
+input[type="email"], input[type="text"], textarea, input[type="submit"]{
+display: block;
+background-color: black;
+font-size: medium;
+color: rgb(12, 167, 107);
+border: 3px;
+border-style: solid;
+border-color: blue;
+border-radius: 15px;
+margin-bottom:  15px;
+margin-top: 15px;
+}
